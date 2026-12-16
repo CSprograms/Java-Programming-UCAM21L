@@ -1,0 +1,11 @@
+*.class
+*.jar
+*.log
+.idea/
+.vscode/
+*.iml
+out/
+bin/
+__pycache__/
+.DS_Store
+Thumbs.db
